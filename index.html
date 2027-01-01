@@ -9,7 +9,7 @@
 body:not(.unlocked)>:not(#accessGate){display:none!important}
 #accessGate{min-height:100vh;display:grid;place-items:center;padding:24px;background:linear-gradient(135deg,#171a25,#24215b 55%,#635bff);font-family:Arial,Helvetica,sans-serif}
 #accessGate .gate-card{width:min(100%,430px);background:#fff;border:1px solid #e5e7eb;border-radius:18px;padding:30px;box-shadow:0 18px 55px #0004;text-align:center}
-#accessGate .gate-logo{width:58px;height:58px;margin:0 auto 16px;border-radius:14px;background:linear-gradient(135deg,#24215b,#635bff);display:grid;place-items:center;color:#fff;font-weight:900;font-size:20px}
+#accessGate .gate-logo{display:block;width:150px;height:76px;object-fit:contain;margin:0 auto 18px;border-radius:0;background:transparent}
 #accessGate h1{font-size:21px;margin:0 0 8px;color:#111827}#accessGate p{font-size:13px;line-height:1.5;color:#64748b;margin:0 0 20px}
 #accessGate input{width:100%;padding:13px;border:1px solid #cbd5e1;border-radius:9px;font-size:14px;letter-spacing:1px;margin-bottom:12px}
 #accessGate button{width:100%;padding:12px;border:0;border-radius:9px;background:#635bff;color:#fff;font-weight:700;cursor:pointer}
@@ -18,7 +18,7 @@ body:not(.unlocked)>:not(#accessGate){display:none!important}
 <body>
 <div id="accessGate" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
   <div class="gate-card">
-    <div class="gate-logo">PW</div>
+    <img class="gate-logo" src="https://instasize.com/api/image/97242c535f1873b066815285860478cd8b53e50d7815844e4fc77e6991f047dc.png" alt="ProdWave logo">
     <h1 id="gateTitle">Employer Portal Access</h1>
     <p>Enter the authorised Prodwave security code to continue.</p>
     <form id="accessForm" autocomplete="off">
